@@ -7,7 +7,7 @@ It currently watches:
 - Publicly indexed LinkedIn hiring posts, through a web search API
 - LinkedIn job-alert emails that you forward into the service
 
-It does not log in to LinkedIn, drive a browser, apply to jobs, message anyone, or send connection requests. Keyword rules decide what is relevant. There is no AI classifier.
+It does not log in to LinkedIn, drive a browser, apply to jobs, message anyone, or send connection requests. Keyword rules decide what is relevant.
 
 ## What it sends
 
