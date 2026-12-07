@@ -1,0 +1,46 @@
+{
+  "job_titles": [
+    "React Native Developer",
+    "Senior React Native Developer",
+    "Mobile Application Engineer",
+    "Mobile App Developer",
+    "Python Developer",
+    "Django Developer",
+    "Python Backend Developer",
+    "Backend Developer",
+    "Full Stack Developer",
+    "Full Stack Python Developer"
+  ],
+  "search_phrases": [
+    "We're hiring React Native Developer",
+    "Looking for React Native Developers",
+    "Hiring Python Developers",
+    "Django Developer Hiring",
+    "Looking for Backend Engineers",
+    "Immediate Hiring – React Native",
+    "Full Stack Developer Opportunity",
+    "Mobile Application Engineer Hiring",
+    "Hiring React Native Engineer",
+    "Looking for Django Developer",
+    "Python Backend Developer Hiring",
+    "We're hiring Full Stack Developer",
+    "Looking for Mobile App Developer"
+  ],
+  "hiring_intents": [
+    "hiring",
+    "looking for",
+    "we are hiring",
+    "we're hiring"
+  ],
+  "location_keywords": [
+    "India",
+    "Remote",
+    "Pune",
+    "Bangalore",
+    "Hyderabad",
+    "Mumbai",
+    "Delhi",
+    "Noida",
+    "Indore"
+  ]
+}
